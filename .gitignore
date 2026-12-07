@@ -1,0 +1,24 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# MAUI generated files
+*.apk
+*.aab
+*.ipa
+*.app
+*.msix
+*.msixbundle
+
+# OS files
+.DS_Store
+Thumbs.db
